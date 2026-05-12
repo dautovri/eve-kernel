@@ -1,1 +1,0 @@
-#undef NV_FD_EMPTY_PRESENT

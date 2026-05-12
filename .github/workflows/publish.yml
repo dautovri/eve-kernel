@@ -3,7 +3,7 @@ name: Building and pushing Eve kernel images
 on:
     push:
         branches:
-            - "eve-kernel-arm64-v6.8.12-nvidia-jp7"
+            - "eve-kernel-arm64-v6.14-nvidia-spark"
 
 concurrency:
     group: main-build-${{ github.ref }}

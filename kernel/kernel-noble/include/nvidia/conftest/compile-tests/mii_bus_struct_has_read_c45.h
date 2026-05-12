@@ -1,1 +1,0 @@
-#define NV_MII_BUS_STRUCT_HAS_READ_C45
